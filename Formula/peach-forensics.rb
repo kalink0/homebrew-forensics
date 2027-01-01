@@ -1,8 +1,8 @@
 class PeachForensics < Formula
   desc "Open source DFIR log workbench"
   homepage "https://github.com/kalink0/peach-forensics"
-  url "https://github.com/kalink0/peach-forensics/releases/download/v0.12.0/peach-macos-v0.12.0.tar.gz"
-  sha256 "bfd644d1c9b2728a45f568dabc65ed1585f74933324c070e6052b4059758cec6"
+  url "https://github.com/kalink0/peach-forensics/releases/download/v2027.1.0/peach-macos-v2027.1.0.tar.gz"
+  sha256 "8f2c4ff1d9b8f829fa326ffd856821d9107d5ed357da1ee2afc0b61c36528423"
   license "Apache-2.0"
 
   livecheck do
