@@ -1,9 +1,9 @@
 cask "crush-forensics" do
   arch arm: "arm", intel: "intel"
 
-  version "0.27.0"
-  sha256 arm:   "93148956b905b5cb64864a7fb7655e2cab997d04a8cf5fc03167da6754af49ce",
-         intel: "1efb785698e7f50bdb3ac757c36b2fa9de5df439133822c84d0593d26c328445"
+  version "2027.1.0"
+  sha256 arm:   "5acefdc0211d7b75014d422c020d81b5156191017bff0537264a251c3000e673",
+         intel: "4f435157655019da4a22d7831589d7ec3420bd22fe8de621142ac8baf881ff18"
 
   url "https://github.com/kalink0/crush-forensics/releases/download/v#{version}/crush-macos-#{arch}-v#{version}.zip"
   name "Crush"
